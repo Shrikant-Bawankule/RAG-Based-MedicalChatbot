@@ -2,3 +2,5 @@ venv/
 logs/
 RAG_Medcal_Chatbot.egg-info/
 .env
+myenv/
+zscaler_root.pem
